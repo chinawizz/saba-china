@@ -39,7 +39,7 @@ saba/
 
 1. **Logo:** done (`assets/logo.svg`). If you have the logo's original design file (AI, EPS, PDF or SVG), replace this file with it for a perfect match.
 2. **Menu designs:** save them in `assets/menu/` as `menu-1.jpg`, `menu-2.jpg`, … To use other names or more pages, edit the `menu:` list in `data/content.js`.
-3. **Restaurant details:** fill every `TODO` in `data/content.js` (addresses in English and Chinese, phone, hours, opening year, contacts).
+3. **Restaurant details:** fill every `TODO` in `data/content.js` (addresses in English and Chinese, phone, hours, opening year, WeChat ID). WeChat is the only public contact; put a QR image at `assets/wechat-qr.png` and set `wechatQR` to show it.
 4. **Markets & tourism:** each place is a block in `data/content.js`. Copy a block to add one. The current entries are a starter list. Please check each one.
 
 To preview, open `index.html` in a browser.
