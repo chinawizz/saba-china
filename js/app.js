@@ -14,6 +14,20 @@ const placeCard = (p, cityName) => `
     <a class="map" href="${amap(p.zh + ' ' + cityName)}" target="_blank" rel="noopener">Open in map →</a>
   </article>`;
 
+const legalPage = (title, sections) => {
+  const L = window.SABA_LEGAL;
+  const mail = D.brand.email || 'our contact email (to be added)';
+  const fill = t => esc(t).replace(/\{email\}/g, esc(mail));
+  return `
+    <section class="band"><div class="wrap legal">
+      <h1>${esc(title)}</h1>
+      <p class="upd">Last updated ${esc(L.updated)} · ${esc(D.brand.company)}</p>
+      <nav class="toc" aria-label="On this page">${sections.map((x, i) => `<a href="#${title === 'Terms of Use' ? 'terms' : 'privacy'}" data-go="s${i}">${esc(x.h)}</a>`).join('')}</nav>
+      ${sections.map((x, i) => `<section id="s${i}"><h2>${esc(x.h)}</h2>${x.p.map(t => `<p>${fill(t)}</p>`).join('')}</section>`).join('')}
+      <p class="other">${title === 'Terms of Use' ? 'See also our <a href="#privacy">Privacy Policy</a>.' : 'See also our <a href="#terms">Terms of Use</a>.'}</p>
+    </div></section>`;
+};
+
 const pages = {
   home() {
     const c = D.cities;
@@ -107,6 +121,9 @@ const pages = {
     </div></section>`;
   },
 
+  privacy() { return legalPage('Privacy Policy', window.SABA_LEGAL.privacy); },
+  terms() { return legalPage('Terms of Use', window.SABA_LEGAL.terms); },
+
   hotels() {
     return `
     <section class="band"><div class="wrap">
@@ -155,6 +172,9 @@ function bind() {
       if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); strip.scrollBy({ left: (e.key === 'ArrowRight' ? 1 : -1) * 300, behavior: 'smooth' }); }
     });
   }
+  view.querySelectorAll('[data-go]').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault(); document.getElementById(a.dataset.go)?.scrollIntoView({ behavior: 'smooth' });
+  }));
   const q = view.querySelector('#q');
   if (q) q.addEventListener('input', () => {
     const t = q.value.trim().toLowerCase();
