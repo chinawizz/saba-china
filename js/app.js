@@ -14,10 +14,11 @@ const placeCard = (p, cityName) => `
     <a class="map" href="${amap(p.zh + ' ' + cityName)}" target="_blank" rel="noopener">Open in map →</a>
   </article>`;
 
+const wechatLabel = () => D.brand.wechat ? 'WeChat (ID: ' + D.brand.wechat + ')' : 'WeChat (ID to be added)';
+
 const legalPage = (title, sections) => {
   const L = window.SABA_LEGAL;
-  const mail = D.brand.email || 'our contact email (to be added)';
-  const fill = t => esc(t).replace(/\{email\}/g, esc(mail));
+  const fill = t => esc(t).replace(/\{contact\}/g, esc(wechatLabel()));
   return `
     <section class="band"><div class="wrap legal">
       <h1>${esc(title)}</h1>
@@ -133,7 +134,7 @@ const pages = {
         <div class="steps">
           <div class="step"><b>For travellers</b>Trusted stays near the markets and our restaurants.</div>
           <div class="step"><b>For hotels</b>Reach buyers and tourists who already use Saba to plan their trip.</div>
-          <div class="step"><b>Get in touch</b>${D.brand.email ? esc(D.brand.email) : 'Partnership contact to be added.'}</div>
+          <div class="step"><b>Get in touch</b>Message us on ${esc(wechatLabel())}.</div>
         </div>
       </div>
     </div></section>`;
@@ -185,6 +186,8 @@ function bind() {
 }
 
 document.getElementById('ftag').textContent = D.brand.tagline;
+{ const w = document.getElementById('fwechat'); w.textContent = 'Contact us on ' + wechatLabel();
+  if (D.brand.wechatQR) { const im = new Image(); im.src = D.brand.wechatQR; im.alt = 'Saba WeChat QR code'; im.className = 'qr'; w.after(im); } }
 document.getElementById('copy').textContent = '© ' + new Date().getFullYear() + ' ' + D.brand.company + ' · Guangzhou · Yiwu';
 window.addEventListener('hashchange', render);
 render();
