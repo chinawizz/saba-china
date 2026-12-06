@@ -16,7 +16,7 @@ window.SABA = {
     since: null,              // TODO: opening year, e.g. 1999 (shows "Serving Guangzhou since 1999")
     tagline: "Our table in China for over 25 years — and your guide to the cities we call home.",
     story: "Our name comes from Saba (سبأ) in Yemen, the ancient land of Sheba. The drawing below shows its ruins.",
-    company: "ANDY TRADING LLC", // website owner (New Mexico LLC). IRS letter says "ANDY GENERAL TRADING LLC" — confirm which is correct
+    company: "ANDY GENERAL TRADING LLC", // website owner (New Mexico LLC)
     email: "",                // TODO
     whatsapp: "",             // TODO
     wechat: ""                // TODO
