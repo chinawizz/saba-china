@@ -121,6 +121,18 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
 .step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
 .step b{display:block;color:var(--hl);font-family:"DM Serif Display",serif;font-size:22px;font-weight:400}
 
+/* legal */
+.legal{max-width:760px}
+.legal h1{font-size:clamp(34px,5vw,48px)}
+.legal .upd{color:var(--soft);font-size:15px;margin:10px 0 22px}
+.legal .toc{display:flex;flex-wrap:wrap;gap:8px;padding:14px;background:var(--tint);border:1px solid var(--line);border-radius:14px;margin-bottom:12px}
+.legal .toc a{font-size:14px;font-weight:600;text-decoration:none;padding:6px 12px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
+.legal section{padding-top:18px;border-top:1px solid var(--line);margin-top:22px}
+.legal h2{font-size:24px;margin-bottom:6px;color:var(--hl)}
+.legal p{max-width:68ch}
+.legal .other{margin-top:30px;color:var(--soft)}
+.legal .other a{color:var(--hl);font-weight:700}
+
 /* footer */
 .foot{background:var(--brown2);color:var(--sand);padding:44px max(5vw,16px) 28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:28px}
 .flogo{width:84px;height:auto;display:block;margin-bottom:10px}
@@ -128,7 +140,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
 .fcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px}
 .fcols h4{margin:0 0 8px;color:var(--sand2);font-size:14px}
 .fcols a{display:block;text-decoration:none;padding:4px 0;color:var(--sand)}
-.copy{grid-column:1/-1;font-size:13px;border-top:1px solid #5a3d1f;padding-top:16px;margin:0}
+.copy{grid-column:1/-1;max-width:none !important;font-size:13px;border-top:1px solid #5a3d1f;padding-top:16px;margin:0}
 
 .hero .big{animation:rise .9s ease-out both}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
