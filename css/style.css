@@ -134,6 +134,8 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
 .legal .other a{color:var(--hl);font-weight:700}
 
 /* footer */
+.foot .wechat{color:var(--sand);font-weight:700}
+.foot .qr{width:120px;height:120px;border-radius:10px;background:#fff;padding:6px;display:block}
 .foot{background:var(--brown2);color:var(--sand);padding:44px max(5vw,16px) 28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:28px}
 .flogo{width:84px;height:auto;display:block;margin-bottom:10px}
 .foot p{color:#d9c4a3;max-width:40ch}
