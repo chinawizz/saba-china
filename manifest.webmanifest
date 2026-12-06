@@ -1,0 +1,12 @@
+{
+  "name": "Saba — Guangzhou & Yiwu",
+  "short_name": "Saba",
+  "description": "Saba restaurant menu and locations, plus a guide to the markets and sights of Guangzhou and Yiwu.",
+  "start_url": "./index.html#home",
+  "display": "standalone",
+  "background_color": "#5e3508",
+  "theme_color": "#5e3508",
+  "icons": [
+    { "src": "assets/logo.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
