@@ -17,9 +17,8 @@ window.SABA = {
     tagline: "Our table in China for over 25 years — and your guide to the cities we call home.",
     story: "Our name comes from Saba (سبأ) in Yemen, the ancient land of Sheba. The drawing below shows its ruins.",
     company: "ANDY GENERAL TRADING LLC", // website owner (New Mexico LLC)
-    email: "",                // TODO
-    whatsapp: "",             // TODO
-    wechat: ""                // TODO
+    wechat: "harazigroup",    // WeChat ID — the only public contact
+    wechatQR: ""              // optional: e.g. "assets/wechat-qr.png" to show your WeChat QR code
   },
 
   // Put your menu design images in assets/menu/ with these names

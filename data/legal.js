@@ -7,7 +7,7 @@
   This is a starting draft, not legal advice. Have a lawyer review it,
   especially for China (PIPL) once the app collects personal information.
 
-  {email} is replaced with brand.email from content.js.
+  {contact} is replaced with the WeChat ID from content.js (brand.wechat).
 */
 window.SABA_LEGAL = {
   updated: "6 December 2026",
@@ -15,7 +15,7 @@ window.SABA_LEGAL = {
   privacy: [
     { h: "Who we are",
       p: ["This website and the Saba app are operated by ANDY GENERAL TRADING LLC, a limited liability company registered in New Mexico, USA (\"we\", \"us\"). We run Saba restaurants in Guangzhou and Yiwu, China.",
-          "Questions about this policy: {email}."] },
+          "Questions about this policy: contact us on {contact}."] },
     { h: "What we collect",
       p: ["We do not ask you for any personal information. The website has no sign-up, no account, no contact form and no payments.",
           "We do not use cookies, advertising trackers or analytics tools."] },
@@ -28,11 +28,11 @@ window.SABA_LEGAL = {
     { h: "Links to other services",
       p: ["Map links open Amap (高德地图) or another map service, and some pages may link to other websites. Those services have their own privacy policies, which apply once you leave our site."] },
     { h: "When you contact us",
-      p: ["If you email us or message us on WhatsApp or WeChat, we receive your name, contact details and whatever you write. We use this only to reply to you and do not sell or share it. Because we operate in both the USA and China, your message may be handled in either country."] },
+      p: ["Our only contact channel is WeChat. If you message us there, we receive your WeChat name and profile details and whatever you write. We use this only to reply to you and do not sell or share it. WeChat itself handles your messages under Tencent's own privacy policy. Because we operate in both the USA and China, your message may be handled in either country."] },
     { h: "Children",
       p: ["The website is a general audience restaurant and travel guide. We do not knowingly collect personal information from children."] },
     { h: "Your choices and rights",
-      p: ["Depending on where you live, you may have the right to ask what personal information we hold about you and to have it corrected or deleted. Since the website collects none, this mainly applies to messages you send us. Contact us at {email} and we will respond."] },
+      p: ["Depending on where you live, you may have the right to ask what personal information we hold about you and to have it corrected or deleted. Since the website collects none, this mainly applies to messages you send us. Contact us on {contact} and we will respond."] },
     { h: "Changes to this policy",
       p: ["We plan to add features to the Saba app, such as accounts, saved places and hotel listings. Before any feature collects personal information, we will update this policy and show the new date at the top."] }
   ],
@@ -58,6 +58,6 @@ window.SABA_LEGAL = {
     { h: "Governing law",
       p: ["These terms are governed by the laws of the State of New Mexico, USA, except where the law of your country gives you protections that cannot be waived."] },
     { h: "Changes and contact",
-      p: ["We may update these terms as the site and app grow. The date at the top shows the latest version. Questions: {email}."] }
+      p: ["We may update these terms as the site and app grow. The date at the top shows the latest version. Questions: contact us on {contact}."] }
   ]
 };
