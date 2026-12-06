@@ -14,6 +14,7 @@ Restaurant website and city guide for **Saba**: the original restaurant in Guang
 | Guangzhou | Two tabs: **Markets** and **Tourism**, with search |
 | Yiwu | Two tabs: **Markets** and **Tourism**, with search |
 | Hotels | "Coming soon" page for future hotel partners |
+| Privacy Policy / Terms of Use | Legal pages, linked in the footer (text in `data/legal.js`) |
 
 ## Project structure
 
@@ -23,6 +24,7 @@ saba/
 ├── css/style.css         all colours, fonts and design
 ├── js/app.js             pages and navigation
 ├── data/content.js       ALL TEXT: brand, menu list, branches, markets, tourism
+├── data/legal.js         Privacy Policy and Terms of Use text
 ├── assets/
 │   ├── logo.svg          Saba logo (sharp vector, traced from your file)
 │   ├── logo-mono.svg     one-colour logo for stamps, printing, dark backgrounds

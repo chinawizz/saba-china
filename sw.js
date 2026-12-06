@@ -1,7 +1,7 @@
 // Saba offline cache — lets the installed app open without internet.
 // Bump VERSION whenever you change files so phones pick up the update.
-const VERSION = 'saba-v2';
-const FILES = ['./', './index.html', './css/style.css', './js/app.js', './data/content.js', './manifest.webmanifest', './assets/logo.svg', './assets/ruins.svg'];
+const VERSION = 'saba-v3';
+const FILES = ['./', './index.html', './css/style.css', './js/app.js', './data/content.js', './data/legal.js', './manifest.webmanifest', './assets/logo.svg', './assets/ruins.svg'];
 
 self.addEventListener('install', e => e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES))));
 self.addEventListener('activate', e => e.waitUntil(
