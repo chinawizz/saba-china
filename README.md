@@ -1,5 +1,7 @@
 # Saba — Website & App Project
 
+Owned by **ANDY GENERAL TRADING LLC** (New Mexico, USA).
+
 Restaurant website and city guide for **Saba**: the original restaurant in Guangzhou (25+ years) and its Yiwu branch. It is built to become a downloadable app later.
 
 ## What's in the site
